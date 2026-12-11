@@ -45,6 +45,7 @@
   </Folder>
   <Folder Name="/Klients/" />
   <Folder Name="/Klients/TwitchR/">
+    <Project Path="../Klients/JT7SKU.TwitchRCLI/JT7SKU.TwitchRCLI.csproj" Id="143ba6a6-aff7-4f2d-93b2-752930608b68" />
     <Project Path="../Klients/StreamKlientUnit.Twitch/StreamKlientUnit.Twitch.TwitchR.Web.csproj" />
   </Folder>
   <Folder Name="/Kontracts/" />
